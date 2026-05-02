@@ -52,7 +52,7 @@ const Index = () => {
             <div className="relative glass-card overflow-hidden aspect-[4/5] max-w-md mx-auto">
               <img src={heroImg} alt="Elite trainer" width={1600} height={1080}
                 className="h-full w-full object-cover" />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 glass-card p-4 animate-float">
                 <div className="flex items-center gap-3">
                   <div className="h-10 w-10 rounded-full gradient-glow grid place-items-center">
